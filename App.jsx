@@ -5,7 +5,7 @@ import ChatList from './components/ChatList';
 import Chat from './components/Chat';
 import AdminPanel from './components/AdminPanel';
 
-const API = 'https://ruus.onrender.com/';
+const API = 'https://ruus.onrender.com';
 
 export default function App() {
   const [user, setUser] = useState(null);
